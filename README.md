@@ -2,7 +2,7 @@
 
 Final-year CSE (Data Science) student at LTCE, Mumbai.
 
-I'm interested in **AI/ML**, **full-stack development**, and **blockchain** — and in building practical products that combine them.
+I'm interested in **AI**, **machine learning**, **deep learning**, **Python**, **full-stack development**, and **blockchain** — and in building practical products that combine them.
 
 **Currently:** Working on my final-year major project and building web products.
 
@@ -57,10 +57,22 @@ Next.js gym landing page template with Tailwind CSS.
 
 **Live demo:** https://iron-district-mayank-db9f.vercel.app
 
+### Additional project
+
+- [Student Performance Prediction](https://github.com/mayankji23/student-performance-prediction.) — earlier browser prototype (Project SYNAPSE) that trains a small Brain.js neural network in the browser on synthetic data to estimate a performance score, with a rule-based study plan and analytics chart.
+
 ---
 
 ## Interests
 
-- AI/ML — computer vision, audio classification, and NLP
+- AI and machine learning — computer vision, audio classification, and NLP
+- Deep learning
+- Python
 - Full-stack web development
 - Blockchain and decentralized applications
+
+---
+
+## Contact
+
+- GitHub: [@mayankji23](https://github.com/mayankji23)
